@@ -1,7 +1,7 @@
-This is the installing process that finally work for me:
+This process worked for me on Ubuntu 16.04.1
 
 ```
-sudo apt-get install python-dev python-setuptools libcupsimage2-dev 
+sudo apt-get install python-dev python-setuptools libcupsimage2-dev
 sudo easy_install pip
 sudo pip install -U cloudprint
 sudo pip install -U python-daemon
